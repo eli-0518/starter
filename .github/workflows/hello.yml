@@ -1,4 +1,4 @@
-name: Hello action
+name: Hello Actions
 on:
   workflow_dispatch:
 permissions:
@@ -7,5 +7,5 @@ jobs:
   hello:
     runs-on: ubuntu-latest
     steps:
-      - name: say Hello
-        run: echo "Hello, gagai"
+      - name: Say hello
+        run: echo "Hello from Gakkai"
